@@ -2,13 +2,13 @@
 
 ## About Me
 
-I'm currently building a full-stack web application using React and Node.js.
+I'm an aspiring Full Stack Developer currently building **Placify**, a full-stack MERN application that helps students prepare for placements through AI-powered career tools.
 
-- **Collaborating on:** Open-source projects related to frontend development or AI tools
-- **Seeking guidance on:** System design and advanced DSA problems
-- **Currently learning:** Data Structures & Algorithms (Java), and the React framework
-- **Ask me about:** HTML, CSS, JavaScript, and how I built my NewsX app
-- **Highlight:** Solved 100+ DSA challenges to date
+- **Currently building:** Placify – AI-powered Career Preparation Platform using React.js, Node.js, Express.js, MongoDB, and Groq API
+- **Currently learning:** Advanced Backend Development, System Design, and Data Structures & Algorithms
+- **Interested in:** Full Stack Development, Backend Engineering, REST APIs, Authentication, and AI-powered web applications
+- **Ask me about:** HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB, and building full-stack web applications
+- **Goal:** Build impactful software that solves real-world problems while continuously improving as a software engineer
 
 ## Connect
 
@@ -16,7 +16,7 @@ I'm currently building a full-stack web application using React and Node.js.
 
 ## Tech Stack
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/react_router-CA4245.svg?style=for-the-badge&logo=react-router&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwind_css-06B6D4.svg?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Material UI](https://img.shields.io/badge/material_ui-007FFF.svg?style=for-the-badge&logo=mui&logoColor=white) ![Node.js](https://img.shields.io/badge/node.js-339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-000000.svg?style=for-the-badge&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/mongodb-47A248.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Mongoose](https://img.shields.io/badge/mongoose-880000.svg?style=for-the-badge) ![Git](https://img.shields.io/badge/git-F05032.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-181717.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/postman-FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white) ![Vite](https://img.shields.io/badge/vite-646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 
 ## GitHub Stats
 
